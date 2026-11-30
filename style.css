@@ -1,3 +1,28 @@
 h1{
+    
+    font-family: "Old London";
+    font-size: 50pt;
+    }
+
+@font-face{
+    font-family: "Old London";
+    src: url("fonts/OldLondon.ttf");
+}
+
+header{
     text-align: center;
 }
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+nav a{
+   text-decoration: none;
+   color: black;
+
+}
+
+    
