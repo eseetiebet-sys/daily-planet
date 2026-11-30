@@ -25,4 +25,20 @@ nav a{
 
 }
 
-    
+ main{
+    display: grid;
+    justify-items: center;
+    padding: 20px;
+ } 
+ 
+ .featured {
+    width: 500px;
+    padding: 15px;
+    background-color: white;
+ }
+
+ .featured img{
+    width: 100%;
+    height: auto;
+    display: block;
+ }
